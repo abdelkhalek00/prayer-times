@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="css/all.min.css">
+        <link rel="stylesheet" href="css/bootstrap.min.css">
+        <link rel="stylesheet" href="css/style.css">
+        <link
+            href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Tajawal:wght@200;300;400;500;700;800;900&display=swap"
+            rel="stylesheet">
+        <title>Document</title>
+    </head>
+    <body style="direction: rtl;">
+        <div class="home">
+            <div class="container">
+                <div class="row">
+                    <div
+                        class="head col-12 py-3 border border-3 border-start-0 border-top-0 border-end-0 border-white">
+                        <h1 class="city text-white mb-3">مصر</h1>
+                        <h3><span
+                                class="day"></span><span
+                                class="date"></span></h3>
+                        <h4 class="current-time fs-2"
+                            style="color:rgb(111, 81, 4);"></h4>
+                    </div>
+                    <div class="col-12 py-5">
+                        <div class="row times">
+                            <h3 class="city mb-4">المنوفيه</h3>
+                            <div
+                                class=" col-6 col-sm-6 col-md-4 col-lg-2 time pb-3">
+                                <div class="item pb-4">
+                                    <h3 class="day py-2 fw-bolder pe-1"
+                                        style="    background: linear-gradient(45deg, rgb(46, 8, 80), rgb(16, 0, 30));">الفجر</h3>
+                                    <h2 class="clock text-center fw-bolder py-5"
+                                        id="fajr-time"></h2>
+                                </div>
+                            </div>
+                            <div
+                                class="col-6 col-sm-6 col-md-4 col-lg-2 time pb-3">
+                                <div class="item pb-4">
+                                    <h3 class="day py-2 fw-bolder pe-1"
+                                        style="    background: linear-gradient(45deg, rgb(46, 8, 80), rgb(16, 0, 30));">الشروق</h3>
+                                    <h2 class="clock text-center fw-bolder py-5"
+                                        id="shrook-time"></h2>
+                                </div>
+                            </div>
+                            <div
+                                class="col-6 col-sm-6 col-md-4 col-lg-2 time pb-3">
+                                <div class="item pb-4">
+                                    <h3 class="day py-2 fw-bolder pe-1"
+                                        style="    background: linear-gradient(45deg, rgb(46, 8, 80), rgb(16, 0, 30));">الظهر</h3>
+                                    <h2 class="clock text-center fw-bolder py-5"
+                                        id="duhr-time"></h2>
+                                </div>
+                            </div>
+                            <div
+                                class="col-6 col-sm-6 col-md-4 col-lg-2 time pb-3">
+                                <div class="item pb-4">
+                                    <h3 class="day py-2 fw-bolder pe-1"
+                                        style="    background: linear-gradient(45deg, rgb(46, 8, 80), rgb(16, 0, 30));">العصر</h3>
+                                    <h2 class="clock text-center fw-bolder py-5"
+                                        id="asr-time"></h2>
+                                </div>
+                            </div>
+                            <div
+                                class="col-6 col-sm-6 col-md-4 col-lg-2 time pb-3">
+                                <div class="item pb-4">
+                                    <h3 class="day py-2 fw-bolder pe-1"
+                                        style="    background: linear-gradient(45deg, rgb(46, 8, 80), rgb(16, 0, 30));">المغرب</h3>
+                                    <h2 class="clock text-center fw-bolder py-5"
+                                        id="magrab-time"></h2>
+                                </div>
+                            </div>
+                            <div
+                                class="col-6 col-sm-6 col-md-4 col-lg-2 time pb-3">
+                                <div class="item pb-4">
+                                    <h3 class="day py-2 fw-bolder pe-1"
+                                        style="    background: linear-gradient(45deg, rgb(46, 8, 80), rgb(16, 0, 30));">العشاء</h3>
+                                    <h2 class="clock text-center fw-bolder py-5"
+                                        id="isha-time"></h2>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div
+                        class="col-lg-2 col-sm-4 col-md-3 col-5 text-center mx-auto pb-5 pb-lg-0 text-center">
+                        <select name id="select-city"
+                            class="form-control bg-transparent">
+                            <option value="Menoufia" selected>المنوفيه</option>
+                            <option value="cairo">القاهره</option>
+                            <option value="Giza">الجيزه</option>
+                            <option value="Alexandria">الاسكندريه</option>
+                            <option value="Qalyubia">القليوبيه</option>
+                            <option value="Al Sharqia">الشرقية</option>
+                            <option value="Dakahlia">الدقهليه</option>
+                            <option value="Ismailia">الاسماعليه</option>
+                            <option value="Kafr El Sheikh">كفر الشيح</option>
+                            <!-- <option value="Damietta">دمياط</option> -->
+                            <option value="suez">السويس</option>
+                            <option value="Beheira">البحيره</option>
+                            <option value="Luxor">الاقصر</option>
+                            <option value="Port Said">بورسعيد</option>
+                            <option value="Faiyum">الفيوم</option>
+                            <option value="Minya">المنيا</option>
+                            <option value="Asyut">اسيوط</option>
+                            <option value="Beni Suef">بنى سويف</option>
+                            <option value="Qena">قنا</option>
+                            <!-- <option value="Red Sea">البحر الاحمر</option> -->
+                            <option value="Sohag">سوهاج</option>
+                            <option value="South Sinai">شمال سيناء</option>
+                            <option value="North Sinai">جنوب سيناء</option>
+                            <option value="Gharbia">الغربيه</option>
+                            <option value="Matrouh">مطروح</option>
+                            <!-- <option value="New Valley">الوادي الجديد</option> -->
+                            <option value="Aswan">اسوان</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+            <div id="loader">
+                <div class="spinner"></div>
+            </div>
+        </div>
+
+        <script
+            src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+        <!-- <script src="node_modules/axios/dist/axios.min.js"></script> -->
+        <script src="js/main.js"></script>
+
+    </body>
+</html>
